@@ -3,7 +3,7 @@ export const SITE_LEGAL_NAME = "Harbor Intelligence Group, LLC";
 export const SITE_TAGLINE =
   "A Florida-based company that owns and operates a small family of independent websites.";
 export const SITE_DESCRIPTION =
-  "Harbor Intelligence Group, LLC is a Florida-based holding company that owns and operates a small family of independent websites. Based in Pensacola.";
+  "Harbor Intelligence Group, LLC is a Florida owned company that owns and operates a small family of independent websites.";
 
 export function getSiteUrl(): string {
   const fromEnv = process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "");

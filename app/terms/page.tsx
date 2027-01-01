@@ -24,8 +24,8 @@ export default function TermsPage() {
           may change over time.
         </p>
         <p>
-          Links to other sites, including Harbor Cyber Defense, are provided for
-          convenience. Those sites have their own practices.
+          Links to other sites are provided for convenience. Those sites have
+          their own practices.
         </p>
         <p>
           A fuller terms page can replace this one later. Until then, treat this

@@ -1,6 +1,6 @@
 # Harbor Intelligence Group
 
-Company website for Harbor Intelligence Group, LLC, a Florida holding company based in Pensacola. The site is a simple umbrella presence: who the company is, and a general contact form.
+Company website for Harbor Intelligence Group, LLC, a Florida owned company. The site is a simple umbrella presence: who the company is, and a general contact form.
 
 This site is ready to deploy on Vercel.
 
@@ -44,7 +44,7 @@ If the three Resend variables are missing, `POST /api/contact` still accepts a v
 ## Project map
 
 - `/` homepage
-- `/about` company and founder
+- `/about` company overview
 - `/contact` general contact form
 - `/privacy` and `/terms` basic placeholder notices
 - `/ventures` redirects to `/`
