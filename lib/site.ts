@@ -5,9 +5,6 @@ export const SITE_TAGLINE =
 export const SITE_DESCRIPTION =
   "Harbor Intelligence Group, LLC is a Florida-based holding company that owns and operates a small family of independent websites. Based in Pensacola.";
 
-export const HCD_URL = "https://harborcyberdefense.com";
-export const HCD_NAME = "Harbor Cyber Defense";
-
 export function getSiteUrl(): string {
   const fromEnv = process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "");
   if (fromEnv) return fromEnv;
