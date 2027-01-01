@@ -1,13 +1,6 @@
 "use client";
 
 import { FormEvent, useState } from "react";
-import type { InquiryType } from "@/lib/contact";
-
-const OPTIONS: { value: InquiryType; label: string }[] = [
-  { value: "partnership", label: "Partnership" },
-  { value: "sponsorship", label: "Sponsorship" },
-  { value: "general", label: "General inquiry" },
-];
 
 type ApiResponse = {
   ok: boolean;
@@ -33,8 +26,6 @@ export function ContactForm() {
         body: JSON.stringify({
           name: String(data.get("name") ?? ""),
           email: String(data.get("email") ?? ""),
-          company: String(data.get("company") ?? ""),
-          inquiryType: String(data.get("inquiryType") ?? "general"),
           message: String(data.get("message") ?? ""),
           website: String(data.get("website") ?? ""),
         }),
@@ -61,66 +52,44 @@ export function ContactForm() {
           <input name="website" tabIndex={-1} autoComplete="off" />
         </label>
       </div>
-      <label className="block text-sm font-medium text-ink">
+      <label className="block text-sm font-medium text-navy">
         Name
         <input
           name="name"
           required
           autoComplete="name"
-          className="mt-1 w-full rounded-md border border-line bg-white px-3 py-2 font-normal"
+          className="mt-1 w-full rounded-md border border-line bg-white px-3 py-2 font-normal text-navy"
         />
       </label>
-      <label className="block text-sm font-medium text-ink">
+      <label className="block text-sm font-medium text-navy">
         Email
         <input
           name="email"
           type="email"
           required
           autoComplete="email"
-          className="mt-1 w-full rounded-md border border-line bg-white px-3 py-2 font-normal"
+          className="mt-1 w-full rounded-md border border-line bg-white px-3 py-2 font-normal text-navy"
         />
       </label>
-      <label className="block text-sm font-medium text-ink">
-        Company <span className="font-normal text-muted">(optional)</span>
-        <input
-          name="company"
-          autoComplete="organization"
-          className="mt-1 w-full rounded-md border border-line bg-white px-3 py-2 font-normal"
-        />
-      </label>
-      <label className="block text-sm font-medium text-ink">
-        Inquiry type
-        <select
-          name="inquiryType"
-          defaultValue="partnership"
-          className="mt-1 w-full rounded-md border border-line bg-white px-3 py-2 font-normal"
-        >
-          {OPTIONS.map((option) => (
-            <option key={option.value} value={option.value}>
-              {option.label}
-            </option>
-          ))}
-        </select>
-      </label>
-      <label className="block text-sm font-medium text-ink">
+      <label className="block text-sm font-medium text-navy">
         Message
         <textarea
           name="message"
           required
           rows={6}
-          className="mt-1 w-full rounded-md border border-line bg-white px-3 py-2 font-normal"
+          className="mt-1 w-full rounded-md border border-line bg-white px-3 py-2 font-normal text-navy"
         />
       </label>
       <button
         type="submit"
         disabled={pending}
-        className="rounded-md bg-ink px-4 py-2.5 text-sm font-semibold text-white hover:bg-black disabled:opacity-60"
+        className="rounded-md bg-navy px-4 py-2.5 text-sm font-semibold text-white hover:bg-navy/90 disabled:opacity-60"
       >
-        {pending ? "Sending..." : "Send inquiry"}
+        {pending ? "Sending..." : "Send message"}
       </button>
       {status ? (
         <p
-          className={`text-sm ${status.ok ? "text-green-dark" : "text-red-700"}`}
+          className={`text-sm ${status.ok ? "text-navy" : "text-red-700"}`}
           role="status"
         >
           {status.message}

@@ -24,14 +24,14 @@ export function Wordmark({ href = "/", compact = false, onClick }: WordmarkProps
       />
       <span className="flex min-w-0 flex-col leading-none">
         <span
-          className={`font-display font-extrabold tracking-tight text-ink ${
+          className={`font-display font-extrabold tracking-tight text-white ${
             compact ? "text-lg" : "text-xl sm:text-2xl"
           }`}
         >
           HARBOR
         </span>
         <span
-          className={`mt-1 font-display font-semibold uppercase text-green ${
+          className={`mt-1 font-display font-semibold uppercase text-brass ${
             compact
               ? "text-[0.58rem] tracking-[0.18em]"
               : "text-[0.62rem] tracking-[0.2em] sm:text-[0.68rem]"

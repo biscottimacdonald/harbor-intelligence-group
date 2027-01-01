@@ -22,7 +22,7 @@ const oxanium = Oxanium({
 export const metadata: Metadata = {
   metadataBase: new URL(getSiteUrl()),
   title: {
-    default: `${SITE_NAME} · Practical niche online businesses`,
+    default: `${SITE_NAME} · A Florida holding company`,
     template: `%s · ${SITE_NAME}`,
   },
   description: SITE_DESCRIPTION,
@@ -46,7 +46,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${nunitoSans.variable} ${oxanium.variable} h-full antialiased`}
     >
-      <body className="flex min-h-full flex-col bg-offwhite text-ink">
+      <body className="flex min-h-full flex-col bg-offwhite text-navy">
         <a href="#main" className="skip-link">
           Skip to content
         </a>

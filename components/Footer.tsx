@@ -4,13 +4,12 @@ import { FOOTER_LINKS, HCD_NAME, HCD_URL, SITE_LEGAL_NAME } from "@/lib/site";
 
 export function Footer() {
   return (
-    <footer className="mt-auto border-t border-line bg-white">
+    <footer className="mt-auto bg-navy text-lightslate">
       <div className="mx-auto flex max-w-6xl flex-col gap-8 px-4 py-10 sm:px-6 md:flex-row md:items-start md:justify-between">
         <div className="max-w-sm">
           <Wordmark compact />
-          <p className="mt-4 text-sm leading-6 text-muted">
-            A Florida LLC that builds and operates small, practical online
-            businesses. Based in Pensacola.
+          <p className="mt-4 text-sm leading-6 text-lightslate">
+            A Florida holding company based in Pensacola.
           </p>
         </div>
         <nav aria-label="Footer" className="flex flex-wrap gap-x-5 gap-y-2">
@@ -18,21 +17,21 @@ export function Footer() {
             <Link
               key={link.href}
               href={link.href}
-              className="text-sm text-muted hover:text-ink"
+              className="text-sm text-lightslate hover:text-white"
             >
               {link.label}
             </Link>
           ))}
         </nav>
       </div>
-      <div className="border-t border-line">
-        <div className="mx-auto flex max-w-6xl flex-col gap-2 px-4 py-4 text-sm text-muted sm:flex-row sm:items-center sm:justify-between sm:px-6">
+      <div className="border-t border-white/10">
+        <div className="mx-auto flex max-w-6xl flex-col gap-2 px-4 py-4 text-sm text-lightslate sm:flex-row sm:items-center sm:justify-between sm:px-6">
           <p>© 2027 {SITE_LEGAL_NAME}</p>
           <p>
             A sister company of{" "}
             <a
               href={HCD_URL}
-              className="font-medium text-ink underline decoration-green/70 underline-offset-2 hover:text-green-dark"
+              className="font-medium text-brass underline decoration-brass/70 underline-offset-2 hover:text-white"
               rel="noreferrer"
               target="_blank"
             >

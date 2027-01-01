@@ -1,12 +1,13 @@
 export const SITE_NAME = "Harbor Intelligence Group";
 export const SITE_LEGAL_NAME = "Harbor Intelligence Group, LLC";
 export const SITE_TAGLINE =
-  "Practical niche online businesses, built with AI and automation, with a human owner accountable for quality.";
+  "A Florida-based company that owns and operates a small family of independent websites.";
 export const SITE_DESCRIPTION =
-  "Harbor Intelligence Group, LLC builds and operates small, useful online businesses powered by AI and automation. A Florida company based in Pensacola.";
+  "Harbor Intelligence Group, LLC is a Florida-based holding company that owns and operates a small family of independent websites. Based in Pensacola.";
 
 export const HCD_URL = "https://harborcyberdefense.com";
 export const HCD_NAME = "Harbor Cyber Defense";
+export const GSP_HUB_URL = "https://gsp-hub-theta.vercel.app";
 
 export function getSiteUrl(): string {
   const fromEnv = process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "");
@@ -16,14 +17,12 @@ export function getSiteUrl(): string {
 }
 
 export const NAV_LINKS = [
-  { href: "/ventures", label: "Ventures" },
   { href: "/about", label: "About" },
   { href: "/contact", label: "Contact" },
 ] as const;
 
 export const FOOTER_LINKS = [
   { href: "/", label: "Home" },
-  { href: "/ventures", label: "Ventures" },
   { href: "/about", label: "About" },
   { href: "/contact", label: "Contact" },
   { href: "/privacy", label: "Privacy" },
