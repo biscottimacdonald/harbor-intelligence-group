@@ -1,17 +1,12 @@
 import Link from "next/link";
 import { Wordmark } from "@/components/Wordmark";
-import { FOOTER_LINKS, HCD_NAME, HCD_URL, SITE_LEGAL_NAME } from "@/lib/site";
+import { FOOTER_LINKS, SITE_LEGAL_NAME } from "@/lib/site";
 
 export function Footer() {
   return (
     <footer className="mt-auto bg-navy text-lightslate">
-      <div className="mx-auto flex max-w-6xl flex-col gap-8 px-4 py-10 sm:px-6 md:flex-row md:items-start md:justify-between">
-        <div className="max-w-sm">
-          <Wordmark compact />
-          <p className="mt-4 text-sm leading-6 text-lightslate">
-            A Florida holding company based in Pensacola.
-          </p>
-        </div>
+      <div className="mx-auto flex max-w-6xl flex-col gap-6 px-4 py-8 sm:px-6 md:flex-row md:items-center md:justify-between">
+        <Wordmark compact />
         <nav aria-label="Footer" className="flex flex-wrap gap-x-5 gap-y-2">
           {FOOTER_LINKS.map((link) => (
             <Link
@@ -25,19 +20,8 @@ export function Footer() {
         </nav>
       </div>
       <div className="border-t border-white/10">
-        <div className="mx-auto flex max-w-6xl flex-col gap-2 px-4 py-4 text-sm text-lightslate sm:flex-row sm:items-center sm:justify-between sm:px-6">
+        <div className="mx-auto max-w-6xl px-4 py-4 text-sm text-lightslate sm:px-6">
           <p>© 2027 {SITE_LEGAL_NAME}</p>
-          <p>
-            A sister company of{" "}
-            <a
-              href={HCD_URL}
-              className="font-medium text-brass underline decoration-brass/70 underline-offset-2 hover:text-white"
-              rel="noreferrer"
-              target="_blank"
-            >
-              {HCD_NAME}
-            </a>
-          </p>
         </div>
       </div>
     </footer>

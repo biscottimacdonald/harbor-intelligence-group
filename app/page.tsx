@@ -1,6 +1,5 @@
 import Image from "next/image";
 import Link from "next/link";
-import { GSP_HUB_URL } from "@/lib/site";
 
 export default function HomePage() {
   return (
@@ -39,18 +38,6 @@ export default function HomePage() {
               Contact
             </Link>
           </div>
-          <p className="mt-10 text-sm text-lightslate">
-            One of our sites is{" "}
-            <a
-              href={GSP_HUB_URL}
-              className="font-medium text-brass underline decoration-brass/70 underline-offset-2 hover:text-white"
-              rel="noreferrer"
-              target="_blank"
-            >
-              The GSP Hub
-            </a>
-            .
-          </p>
         </div>
       </section>
     </main>

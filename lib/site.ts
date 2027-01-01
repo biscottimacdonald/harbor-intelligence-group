@@ -7,7 +7,6 @@ export const SITE_DESCRIPTION =
 
 export const HCD_URL = "https://harborcyberdefense.com";
 export const HCD_NAME = "Harbor Cyber Defense";
-export const GSP_HUB_URL = "https://gsp-hub-theta.vercel.app";
 
 export function getSiteUrl(): string {
   const fromEnv = process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "");
